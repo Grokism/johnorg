@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "templateId": "default",
+  "label": "Standard PermSet Member Portal (Default MEAN + Nginx)",
+  "cardTitle": "Standard Member Portal",
+  "cardBadge": "Default MEAN App",
+  "cardIcon": "🛡️",
+  "accentColor": "#4f46e5",
+  "summary": "Clean multi-tenant MEAN stack portal with public landing page, /join self-enrollment, and protected /home workspace.",
+  "defaultTheme": "midnight_slate",
+  "defaultHeadlineSuffix": "Member & Developer Portal",
+  "defaultGoal": "Provide a sybil-resistant, zero-PII member workspace backed by an isolated K3s MongoDB database and Nginx reverse proxy.",
+  "defaultFeatures": [
+    "Public landing page with PermSet Member Login and /join self-enrollment",
+    "Protected /home member workspace with isolated MongoDB CRUD (/api/records)",
+    "Top-right Disclosed Credentials dropdown showing public amihuman + private origin PermSet"
+  ],
+  "preserveDeveloperPages": true,
+  "defaultRoles": [],
+  "templateQuestions": []
+}

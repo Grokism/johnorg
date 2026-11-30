@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: johnorg-fe
+  namespace: app-johnorg
+spec:
+  type: ClusterIP
+  selector:
+    app: johnorg-fe
+  ports:
+    - port: 80
+      targetPort: 80
